@@ -1,16 +1,19 @@
 # AGENTS.md
 
-Guidance for AI agents (and humans) working on **Muzix** — a music streaming app with a FastAPI backend, Expo/React Native frontend, and a documented algorithm suite.
+Guidance for AI agents (and humans) working on **Muzix** — a local-first Android music app (Kotlin + Jetpack Compose) backed by YouTube, with a documented algorithm suite.
+
+> The FastAPI backend and the Expo / React Native client were removed from the repository.
+> Sections below that describe them are historical; `android-app/` is the only client.
 
 ## Repo map
 
 ```
 muzix/
-├── backend/          # FastAPI + PostgreSQL + Cloudflare R2 + Upstash Redis
-├── web/muzix/        # Expo Router + React Native + Tamagui + Zustand
+├── android-app/      # Kotlin + Jetpack Compose Android client (active)
 ├── algorithms/       # 16 runtime-algorithm deep-dives (docs, not code)
 ├── design.md         # Design system spec (dark-first, glass-forward)
-├── README.md         # Full docs: architecture, API, env, deployment
+├── docs/             # Migration design, plan, research notes
+├── README.md         # Product docs: what it is, build, permissions
 ├── COPYRIGHT.md      # AGPL-3.0 attribution
 └── screenshots/      # Product + demo screenshots
 ```
